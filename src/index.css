@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  color: rgba(255,255,255,0.94);
-  background: #090c14;
+  color: #3e2d1d;
+  background: #fffbf5;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -13,7 +13,16 @@ html, body, #root {
 body {
   margin: 0;
   background:
-    radial-gradient(circle at top, rgba(249,115,22,0.18), transparent 28%),
-    radial-gradient(circle at 80% 20%, rgba(59,130,246,0.12), transparent 22%),
-    linear-gradient(180deg, #090c14 0%, #0f172a 100%);
+    radial-gradient(circle at 20% 15%, rgba(232,131,74,0.08), transparent 35%),
+    radial-gradient(circle at 80% 70%, rgba(232,131,74,0.06), transparent 40%),
+    linear-gradient(180deg, #fffbf5 0%, #fef6ec 100%);
+}
+
+/* Soft shadow utilities for premium feel */
+.shadow-warm {
+  box-shadow: 0 4px 20px rgba(232,131,74,0.08), 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.shadow-warm-lg {
+  box-shadow: 0 10px 40px rgba(232,131,74,0.12), 0 4px 16px rgba(0,0,0,0.06);
 }
